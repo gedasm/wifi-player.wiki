@@ -15,5 +15,5 @@
 
 ***
 
-# and of course - dir-320 revB router
+### and of course dir-320 revB router where everything from above plugs into
 ![nru](https://cloud.githubusercontent.com/assets/12605057/7852703/9bc25664-050a-11e5-8bd0-5582e1215d5d.jpg)
